@@ -7,7 +7,7 @@ import requests
 app = Flask(__name__)
 
 # Environment variables
-DISCORD_BOT_TOKEN = os.getenv("DISCORD_BOT_TOKEN")
+DISCORD_BOT_TOKEN = os.getenv("MTU4MzY5NDQxODc5MDA2NDE2MQ.Gc58uN.HnQ-KfLNInV5p0aL04Um0xOKf9TP3yRgeLbjec")
 LOG_CHANNEL_ID = os.getenv("LOG_CHANNEL_ID", "1410458084874260592")
 AUTH_SECRET = os.getenv("AUTH_SECRET")  # Optional security
 BOT_DISPLAY_NAME = os.getenv("BOT_DISPLAY_NAME", "CommandLoggerBot")
